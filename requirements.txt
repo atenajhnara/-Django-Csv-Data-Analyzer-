@@ -1,0 +1,5 @@
+Django==4.2.26
+pandas==2.1.1
+plotly==5.18.0
+chardet==5.1.0
+python-dotenv==1.0.1
